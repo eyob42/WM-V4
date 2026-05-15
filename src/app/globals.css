@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --black:    #0C0C0C;
+  --dark:     #141414;
+  --dark2:    #1A1A1A;
+  --dark3:    #222222;
+  --dark4:    #2C2C2C;
+  --gold:     #D4A853;
+  --gold2:    #F0C97A;
+  --gold-dim: #7A5C20;
+  --cream:    #F0EBE0;
+  --muted:    #6A6358;
+  --muted2:   #8A8070;
+  --green2:   #52B788;
+  --red2:     #E05C4B;
+  --blue:     #4A90D9;
+  --border:   rgba(255,255,255,0.07);
+  --border2:  rgba(255,255,255,0.12);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--black);
+  color: var(--cream);
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--dark); }
+::-webkit-scrollbar-thumb { background: var(--dark4); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold-dim); }
+
+/* ── Selection ── */
+::selection { background: rgba(212,168,83,0.25); color: var(--cream); }
+
+/* ── Focus ring ── */
+*:focus-visible {
+  outline: 2px solid rgba(212,168,83,0.5);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ── Textarea / input ── */
+textarea, input {
+  font-family: inherit;
+  color: inherit;
+}
+
+textarea:focus, input:focus { outline: none; }
+
+/* ── Gold gradient border helper ── */
+.gold-top::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+/* ── 3D flip card ── */
+.perspective { perspective: 1200px; }
+.preserve-3d { transform-style: preserve-3d; }
+.backface-hidden { backface-visibility: hidden; }
+.rotate-y-180 { transform: rotateY(180deg); }
+
+/* ── Scrollbar hide utility ── */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ── Ge'ez text rendering ── */
+.geez {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-feature-settings: 'liga' 1, 'kern' 1;
+}
