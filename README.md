@@ -4,6 +4,8 @@
 
 ![Version](https://img.shields.io/badge/version-4.0.0-gold?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-14.2.5-black?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-green?style=flat-square)
 
+### 🌐 [Live Demo](https://wm-v4.vercel.app) | [GitHub](https://github.com/eyob42/WM-V4)
+
 ---
 
 ## 📖 About
@@ -35,6 +37,14 @@ Wudase Maryam V4 is a comprehensive web application designed to help users memor
 | **Progress Tracking** | ✅ | View progress by day sections (Monday-Sunday) |
 | **Mobile Responsive** | ✅ | Optimized for all screen sizes |
 | **Audio Support** | ✅ | Ready for audio file integration |
+
+---
+
+## 🌐 Live Demo
+
+**Try it now:** [https://wm-v4.vercel.app](https://wm-v4.vercel.app)
+
+Create an account and start memorizing the sacred hymns!
 
 ---
 
@@ -99,6 +109,21 @@ Open http://localhost:3000 in your browser.
 - [ ] Offline mode with PWA
 - [ ] Mobile apps (iOS/Android)
 - [ ] Admin dashboard for content management
+
+---
+
+## 🚀 Deployment
+
+This project is deployed on **Vercel** at [wm-v4.vercel.app](https://wm-v4.vercel.app)
+
+### Deploy Your Own
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/eyob42/WM-V4)
+
+**Required Environment Variables:**
+- `MONGODB_URI` - Your MongoDB Atlas connection string
+- `NEXTAUTH_SECRET` - Generate with: `openssl rand -base64 32`
+- `NEXTAUTH_URL` - Your deployment URL (e.g., https://your-app.vercel.app)
 
 ---
 
